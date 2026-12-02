@@ -1,0 +1,11 @@
+Lot_ID,Column,Original_value,Action
+P07-L02,Dry_Mass_g,3.158,"Fixed: value in kg, multiplied by 1000"
+P16-L15,Dry_Mass_g,2.741,"Fixed: value in kg, multiplied by 1000"
+P20-L14,Dry_Mass_g,3.14,"Fixed: value in kg, multiplied by 1000"
+P37-L11,Dry_Mass_g,13.42,"Fixed: value in kg, multiplied by 1000"
+P07-L04,Length_mm,22.81,"Fixed: value in cm, multiplied by 10"
+P07-L05,Length_mm,22.57,"Fixed: value in cm, multiplied by 10"
+P38-L05,Length_mm,59.98,"Fixed: value in cm, multiplied by 10"
+P01-L11,Failure_Load_kN,1712.0,Removed strength: more than 3x the plant's median (likely an extra zero)
+P08-L16,Failure_Load_kN,1603.0,Removed strength: more than 3x the plant's median (likely an extra zero)
+P24-L14,Failure_Load_kN,2474.0,Removed strength: more than 3x the plant's median (likely an extra zero)

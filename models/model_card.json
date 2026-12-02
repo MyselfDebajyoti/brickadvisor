@@ -1,0 +1,307 @@
+{
+  "data_note": "Trained on SYNTHETIC sample data. Retrain on real lab and literature data before giving real advice.",
+  "gate_targets": {
+    "strength_MAPE_pct": 25.0,
+    "absorption_MAE_pct": 2.5,
+    "efflorescence_AUC": 0.75,
+    "quick_class_accuracy": 0.7
+  },
+  "models": {
+    "strength": {
+      "model": "Gradient boosting",
+      "log_target": true,
+      "MAE": 4.248,
+      "R2": 0.575,
+      "MAPE_pct": 24.2,
+      "interval_low": -0.31772350624640167,
+      "interval_high": 0.462630327249975,
+      "n_train": 461,
+      "n_plants": 25,
+      "all_candidates": {
+        "Ridge regression (simple baseline)": {
+          "MAE": 4.542,
+          "R2": 0.558
+        },
+        "Gradient boosting": {
+          "MAE": 4.248,
+          "R2": 0.575
+        }
+      },
+      "feature_range": {
+        "Hand_Moulded": [
+          0.0,
+          1.0
+        ],
+        "SiO2_pct": [
+          47.76,
+          67.75
+        ],
+        "Al2O3_pct": [
+          11.43,
+          23.05
+        ],
+        "Fe2O3_pct": [
+          3.54,
+          9.22
+        ],
+        "CaO_pct": [
+          0.65,
+          10.2
+        ],
+        "MgO_pct": [
+          0.37,
+          3.07
+        ],
+        "Na2O_K2O_pct": [
+          1.69,
+          4.14
+        ],
+        "SO3_pct": [
+          0.02,
+          0.98
+        ],
+        "LOI_pct": [
+          4.57,
+          13.78
+        ],
+        "Flux_Index": [
+          11.060000000000002,
+          19.667
+        ],
+        "Fly_Ash_pct": [
+          0.0,
+          38.0
+        ],
+        "Firing_Temp_C": [
+          710.0,
+          1130.0
+        ],
+        "Soak_h": [
+          1.9,
+          14.8
+        ]
+      },
+      "features": [
+        "Hand_Moulded",
+        "SiO2_pct",
+        "Al2O3_pct",
+        "Fe2O3_pct",
+        "CaO_pct",
+        "MgO_pct",
+        "Na2O_K2O_pct",
+        "SO3_pct",
+        "LOI_pct",
+        "Flux_Index",
+        "Fly_Ash_pct",
+        "Firing_Temp_C",
+        "Soak_h"
+      ],
+      "gate_passed": true
+    },
+    "absorption": {
+      "model": "Gradient boosting",
+      "log_target": false,
+      "MAE": 1.552,
+      "R2": 0.736,
+      "MAPE_pct": 16.2,
+      "interval_low": -2.694533667793119,
+      "interval_high": 2.2858290481159242,
+      "n_train": 470,
+      "n_plants": 25,
+      "all_candidates": {
+        "Ridge regression (simple baseline)": {
+          "MAE": 2.027,
+          "R2": 0.613
+        },
+        "Gradient boosting": {
+          "MAE": 1.552,
+          "R2": 0.736
+        }
+      },
+      "feature_range": {
+        "Hand_Moulded": [
+          0.0,
+          1.0
+        ],
+        "SiO2_pct": [
+          47.76,
+          67.75
+        ],
+        "Al2O3_pct": [
+          11.43,
+          23.05
+        ],
+        "Fe2O3_pct": [
+          3.54,
+          9.22
+        ],
+        "CaO_pct": [
+          0.65,
+          10.2
+        ],
+        "MgO_pct": [
+          0.37,
+          3.07
+        ],
+        "Na2O_K2O_pct": [
+          1.69,
+          4.14
+        ],
+        "SO3_pct": [
+          0.02,
+          0.98
+        ],
+        "LOI_pct": [
+          4.57,
+          13.78
+        ],
+        "Flux_Index": [
+          11.060000000000002,
+          19.667
+        ],
+        "Fly_Ash_pct": [
+          0.0,
+          38.0
+        ],
+        "Firing_Temp_C": [
+          710.0,
+          1130.0
+        ],
+        "Soak_h": [
+          1.9,
+          14.8
+        ]
+      },
+      "features": [
+        "Hand_Moulded",
+        "SiO2_pct",
+        "Al2O3_pct",
+        "Fe2O3_pct",
+        "CaO_pct",
+        "MgO_pct",
+        "Na2O_K2O_pct",
+        "SO3_pct",
+        "LOI_pct",
+        "Flux_Index",
+        "Fly_Ash_pct",
+        "Firing_Temp_C",
+        "Soak_h"
+      ],
+      "gate_passed": true
+    },
+    "efflorescence": {
+      "model": "Gradient boosting classifier",
+      "AUC": 0.825,
+      "accuracy": 0.785,
+      "n_train": 470,
+      "gate_passed": true,
+      "features": [
+        "Hand_Moulded",
+        "SiO2_pct",
+        "Al2O3_pct",
+        "Fe2O3_pct",
+        "CaO_pct",
+        "MgO_pct",
+        "Na2O_K2O_pct",
+        "SO3_pct",
+        "LOI_pct",
+        "Flux_Index",
+        "Fly_Ash_pct",
+        "Firing_Temp_C",
+        "Soak_h"
+      ]
+    },
+    "quick_class": {
+      "model": "Random forest classifier",
+      "accuracy": 0.797,
+      "n_train": 595,
+      "gate_passed": true,
+      "features": [
+        "Envelope_Density_kg_m3",
+        "Water_Absorption_24h_pct",
+        "Length_Deviation_mm",
+        "Warpage_mm",
+        "Efflorescence_rank",
+        "Brick_Type"
+      ],
+      "feature_range": {
+        "Envelope_Density_kg_m3": [
+          1238.7257179823196,
+          2060.527975208083
+        ],
+        "Water_Absorption_24h_pct": [
+          6.392869557609801,
+          20.267245918926022
+        ],
+        "Length_Deviation_mm": [
+          -8.306000000000012,
+          3.2059999999999844
+        ],
+        "Warpage_mm": [
+          0.0,
+          3.9
+        ],
+        "Efflorescence_rank": [
+          0.0,
+          4.0
+        ]
+      }
+    }
+  },
+  "clay_presets": {
+    "Alluvial river clay": {
+      "SiO2_pct": 62.85,
+      "Al2O3_pct": 15.86,
+      "Fe2O3_pct": 5.84,
+      "CaO_pct": 2.22,
+      "MgO_pct": 1.62,
+      "Na2O_K2O_pct": 3.2,
+      "SO3_pct": 0.28,
+      "LOI_pct": 5.99
+    },
+    "Calcareous clay": {
+      "SiO2_pct": 52.32,
+      "Al2O3_pct": 12.68,
+      "Fe2O3_pct": 4.77,
+      "CaO_pct": 9.36,
+      "MgO_pct": 2.09,
+      "Na2O_K2O_pct": 3.18,
+      "SO3_pct": 0.52,
+      "LOI_pct": 11.42
+    },
+    "Lateritic clay": {
+      "SiO2_pct": 47.76,
+      "Al2O3_pct": 23.05,
+      "Fe2O3_pct": 8.03,
+      "CaO_pct": 0.76,
+      "MgO_pct": 0.37,
+      "Na2O_K2O_pct": 1.69,
+      "SO3_pct": 0.1,
+      "LOI_pct": 9.2
+    },
+    "Red soil clay": {
+      "SiO2_pct": 59.34,
+      "Al2O3_pct": 17.33,
+      "Fe2O3_pct": 7.63,
+      "CaO_pct": 1.3,
+      "MgO_pct": 0.96,
+      "Na2O_K2O_pct": 2.54,
+      "SO3_pct": 0.18,
+      "LOI_pct": 7.84
+    }
+  },
+  "firing_range_by_product": {
+    "Burnt clay fly ash brick": [
+      920,
+      1060
+    ],
+    "Hand-moulded clay brick": [
+      710,
+      1030
+    ],
+    "Machine-extruded clay brick": [
+      960,
+      1130
+    ]
+  }
+}

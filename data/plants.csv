@@ -1,0 +1,48 @@
+Plant_ID,Region,Brick_Type,Kiln_or_Curing,Clay_Source,SiO2_pct,Al2O3_pct,Fe2O3_pct,CaO_pct,MgO_pct,Na2O_K2O_pct,SO3_pct,LOI_pct,Clay_Fraction_pct,Silt_pct,Sand_pct,Plasticity_Index
+P01,Chhattisgarh,Burnt clay - hand-moulded,Clamp,Alluvial river clay,64.25,16.91,4.24,0.9,1.55,3.24,0.3,5.48,34.4,49.7,15.9,15.6
+P02,Odisha,Burnt clay - hand-moulded,Clamp,Calcareous clay,53.16,13.63,5.31,8.67,3.07,3.31,0.98,10.22,25.8,39.1,35.1,13.2
+P03,Odisha,Burnt clay - hand-moulded,Zig-zag kiln,Alluvial river clay,58.62,17.49,7.12,3.16,0.89,3.81,0.38,4.57,29.9,47.2,22.9,14.6
+P04,West Bengal,Burnt clay - hand-moulded,Bull's trench kiln,Alluvial river clay,67.75,14.35,4.76,1.21,1.76,3.65,0.32,5.15,33.8,37.7,28.5,17.5
+P05,Jharkhand,Burnt clay - hand-moulded,Bull's trench kiln,Alluvial river clay,62.49,17.06,5.02,2.38,2.02,2.53,0.34,5.8,28.1,39.6,32.3,12.3
+P06,West Bengal,Burnt clay - hand-moulded,Bull's trench kiln,Calcareous clay,49.61,11.43,5.47,10.2,1.87,2.87,0.04,10.26,30.0,46.9,23.1,12.1
+P07,Chhattisgarh,Burnt clay - hand-moulded,Clamp,Alluvial river clay,61.34,15.26,5.86,3.62,1.01,2.99,0.02,5.92,28.0,41.9,30.0,14.8
+P08,Chhattisgarh,Burnt clay - hand-moulded,Zig-zag kiln,Red soil clay,56.31,15.42,5.9,1.63,1.08,2.85,0.06,9.14,29.0,36.0,35.0,14.7
+P09,West Bengal,Burnt clay - hand-moulded,Clamp,Alluvial river clay,62.95,13.87,6.92,1.26,1.23,3.11,0.28,6.89,32.4,45.0,22.6,11.9
+P10,Andhra Pradesh,Burnt clay - hand-moulded,Bull's trench kiln,Red soil clay,67.34,18.96,7.13,1.06,0.94,2.67,0.13,7.53,39.3,27.1,33.6,15.4
+P11,Odisha,Burnt clay - hand-moulded,Bull's trench kiln,Red soil clay,56.54,19.3,7.56,0.65,0.47,2.28,0.05,6.25,35.7,32.7,31.5,16.8
+P12,West Bengal,Burnt clay - hand-moulded,Clamp,Alluvial river clay,61.54,17.07,5.28,2.32,1.68,3.2,0.47,6.68,33.9,46.2,19.9,16.0
+P13,Andhra Pradesh,Burnt clay - machine extruded,Hoffmann kiln,Alluvial river clay,63.36,17.76,6.51,3.26,1.69,3.89,0.04,6.35,29.8,43.5,26.7,14.3
+P14,Andhra Pradesh,Burnt clay - machine extruded,Tunnel kiln,Alluvial river clay,67.28,14.83,5.92,0.95,1.43,2.66,0.45,7.0,28.6,44.4,27.0,14.4
+P15,Jharkhand,Burnt clay - machine extruded,Tunnel kiln,Calcareous clay,54.19,12.98,3.54,9.22,1.32,3.35,0.53,13.78,33.4,35.6,31.0,11.0
+P16,Andhra Pradesh,Burnt clay - machine extruded,Tunnel kiln,Alluvial river clay,61.84,12.89,6.74,1.24,1.31,3.29,0.31,6.09,29.7,44.6,25.7,12.5
+P17,West Bengal,Burnt clay - machine extruded,Zig-zag kiln,Alluvial river clay,64.37,16.13,5.36,1.74,1.41,4.14,0.14,5.64,24.4,36.1,39.5,11.6
+P18,Jharkhand,Burnt clay - machine extruded,Zig-zag kiln,Red soil clay,60.57,16.85,8.07,0.76,1.17,2.81,0.33,6.99,29.9,39.7,30.3,11.9
+P19,Andhra Pradesh,Burnt clay - machine extruded,Zig-zag kiln,Alluvial river clay,65.92,16.13,5.26,3.0,2.4,3.29,0.41,5.98,30.4,36.0,33.6,13.7
+P20,Odisha,Heavy-duty engineering clay,Tunnel kiln,Alluvial river clay,57.5,15.51,7.7,3.76,1.61,2.83,0.11,5.48,36.4,54.8,8.8,16.8
+P21,Jharkhand,Heavy-duty engineering clay,Tunnel kiln,Red soil clay,53.42,17.57,7.14,1.78,1.16,2.3,0.35,8.13,27.9,34.1,38.1,13.6
+P22,West Bengal,Burnt clay - perforated/hollow,Hoffmann kiln,Alluvial river clay,59.94,17.41,4.86,2.14,1.44,2.99,0.36,8.07,36.2,49.3,14.4,12.9
+P23,Odisha,Burnt clay - perforated/hollow,Hoffmann kiln,Red soil clay,59.59,16.92,9.31,1.25,1.04,1.77,0.11,8.32,21.6,43.1,35.3,10.7
+P24,West Bengal,Burnt clay - perforated/hollow,Hoffmann kiln,Alluvial river clay,59.65,16.01,4.63,3.09,1.65,3.43,0.52,6.1,26.9,53.2,19.9,15.8
+P25,Jharkhand,Burnt clay fly ash,Zig-zag kiln,Red soil clay,58.38,16.99,9.22,1.94,1.04,2.71,0.18,7.58,34.0,43.0,23.1,11.5
+P26,West Bengal,Burnt clay fly ash,Hoffmann kiln,Lateritic clay,47.76,23.05,8.03,0.76,0.37,1.69,0.1,9.2,34.1,24.9,41.0,17.0
+P27,West Bengal,Burnt clay fly ash,Hoffmann kiln,Alluvial river clay,60.74,16.76,5.14,2.31,2.65,2.15,0.35,6.83,28.9,43.8,27.4,13.2
+P28,West Bengal,Burnt clay fly ash,Zig-zag kiln,Red soil clay,62.82,16.25,8.37,1.3,0.89,2.16,0.16,9.25,37.6,41.1,21.3,15.3
+P29,Jharkhand,Fly ash-lime-gypsum (FAL-G),Water cured,None (no clay),,,,,,,,,,,,
+P30,Andhra Pradesh,Fly ash-lime-gypsum (FAL-G),Steam cured,None (no clay),,,,,,,,,,,,
+P31,Chhattisgarh,Fly ash-lime-gypsum (FAL-G),Steam cured,None (no clay),,,,,,,,,,,,
+P32,West Bengal,Fly ash-lime-gypsum (FAL-G),Steam cured,None (no clay),,,,,,,,,,,,
+P33,Odisha,Fly ash-lime-gypsum (FAL-G),Steam cured,None (no clay),,,,,,,,,,,,
+P34,Odisha,Fly ash-lime-gypsum (FAL-G),Water cured,None (no clay),,,,,,,,,,,,
+P35,Chhattisgarh,Calcium silicate (sand-lime),Autoclave,None (no clay),,,,,,,,,,,,
+P36,Jharkhand,Calcium silicate (sand-lime),Autoclave,None (no clay),,,,,,,,,,,,
+P37,Jharkhand,AAC block,Autoclave,None (no clay),,,,,,,,,,,,
+P38,Odisha,AAC block,Autoclave,None (no clay),,,,,,,,,,,,
+P39,Odisha,AAC block,Autoclave,None (no clay),,,,,,,,,,,,
+P40,West Bengal,Solid concrete block,Moist cured,None (no clay),,,,,,,,,,,,
+P41,Chhattisgarh,Solid concrete block,Moist cured,None (no clay),,,,,,,,,,,,
+P42,Jharkhand,Solid concrete block,Moist cured,None (no clay),,,,,,,,,,,,
+P43,Odisha,Compressed stabilised earth block,Moist cured,Lateritic clay,50.45,19.17,11.86,0.61,0.25,1.2,0.15,11.72,31.5,23.4,45.1,18.1
+P44,Andhra Pradesh,Compressed stabilised earth block,Moist cured,Red soil clay,56.57,16.36,8.47,1.08,1.42,3.06,0.22,4.65,28.5,31.7,39.7,11.3
+P45,Odisha,Fireclay refractory,Tunnel kiln,Fireclay,55.51,32.54,1.49,0.41,0.28,1.39,0.07,0.48,47.5,20.7,31.8,24.1
+P46,Odisha,Fireclay refractory,Tunnel kiln,Fireclay,52.28,34.81,1.46,0.62,0.46,0.97,0.04,0.57,41.8,34.3,24.0,21.6
+P47,Chhattisgarh,High-alumina refractory,Tunnel kiln,Bauxite-alumina mix,20.79,76.15,2.45,0.48,0.3,0.62,0.03,0.41,35.6,29.2,35.2,15.5

@@ -1,0 +1,8 @@
+use_id,use_label,min_strength_MPa,max_absorption_pct,max_efflorescence,allowed_families,excluded_types,ask_storeys,basis,note
+partition,Partition or non-load-bearing wall,3.5,,Moderate,Fired;Chemical;Hydraulic,,no,IS 1077 lowest class (3.5 N/mm2),Lighter and better-insulating units are ranked higher.
+infill,Infill wall in an RCC-frame building,3.5,,Moderate,Fired;Chemical;Hydraulic,,no,IS 1077 lowest class (3.5 N/mm2),The frame carries the load; light weight reduces load on the frame.
+boundary,Boundary or compound wall,5,20,Moderate,Fired;Chemical;Hydraulic,AAC block,no,Project default - confirm with supervisor,Exposed to rain on both sides.
+loadbearing_1_2,Load-bearing wall (1 to 2 storeys),7.5,20,Moderate,Fired;Chemical;Hydraulic,AAC block,yes,DEFAULT - confirm with supervisor and IS 1905 design,An engineer must confirm the class by IS 1905 design.
+loadbearing_3_4,Load-bearing wall (3 to 4 storeys),10,15,Slight,Fired;Chemical;Hydraulic,AAC block,yes,DEFAULT - confirm with supervisor and IS 1905 design,An engineer must confirm the class by IS 1905 design.
+plinth,Basement / plinth / foundation masonry,5,15,Slight,Fired;Chemical;Hydraulic,AAC block,no,IS 1905 cl. 4.2.2.6(a): bricks in basement and plinth at least 5 N/mm2; absorption limit is this project's safety margin,Stays damp; low absorption matters.
+lining,"Kiln, furnace or fireplace lining",15,,,Refractory,,no,IS 6 / IS 8 fireclay refractories,Ordinary building bricks fail at high temperature.
